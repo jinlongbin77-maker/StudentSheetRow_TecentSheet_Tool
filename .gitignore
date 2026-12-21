@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller 构建产物
+build/
+dist/
+*.spec.bak
+
+# 本机私有数据（不入库）
+文档库.json
+截图工具_自检结果.txt
+
+# 运行时临时文件
+_tmp_*.png
+fresh_*.png
+calibrate_*.png
+screenshots/
+check2/
+name_strip/
+_workflow_test/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WorkBuddy 项目数据
+.workbuddy/
