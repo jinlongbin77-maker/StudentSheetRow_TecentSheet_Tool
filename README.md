@@ -59,7 +59,9 @@ pyinstaller --noconfirm --clean 腾讯文档截图工具.spec
 # 产物在 dist\腾讯文档截图工具.exe
 ```
 
-图标源文件在 `assets/app_icon.svg`，可用 `python assets/make_icon.py` 重新生成 PNG/ICO。
+图标源文件在 `assets/app_icon.svg`，可用 `python assets/make_icon.py` 重新生成 PNG/ICO，
+`python assets/make_social_preview.py` 生成 1280×640 的仓库分享卡片图
+（`assets/social_preview.png`，可在仓库 Settings → Social preview 上传）。
 
 ## 项目结构
 
@@ -68,7 +70,7 @@ pyinstaller --noconfirm --clean 腾讯文档截图工具.spec
 ├── screenshot_app.py           # 图形界面
 ├── tencent_sheet_screenshot.py # 截图引擎（浏览器 / 表头识别 / 拼接）
 ├── 腾讯文档截图工具.spec       # PyInstaller 打包配置（含图标）
-├── assets/                     # 应用图标（SVG/PNG/ICO + 生成脚本）
+├── assets/                     # 应用图标（SVG/PNG/ICO/分享卡片图 + 生成脚本）
 ├── docs/使用说明.md            # 使用者图文说明
 └── README.md
 ```
