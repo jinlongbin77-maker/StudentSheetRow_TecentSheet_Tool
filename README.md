@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app_icon.png" width="120" alt="应用图标">
+  <img src="assets/app_icon.svg" width="120" alt="应用图标">
 </p>
 
 # 学员表格逐行截图工具
